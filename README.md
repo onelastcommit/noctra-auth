@@ -4,7 +4,7 @@ Token service for the [`noctra-agent`](https://github.com/apps/noctra-agent) Git
 
 A Noctra instance links itself once with `noctra github login`. After that it asks this service for a fresh installation token whenever it needs one. Each token is valid for at most an hour, covers exactly one repository, and carries only the permissions the caller asked for.
 
-It runs on Cloudflare Workers with a D1 database. The hosted instance is `https://auth.getnoctra.dev`.
+It runs on Cloudflare Workers with a D1 database. The hosted instance is `https://noctra-auth.onelastcommit.dev`.
 
 ## How it works
 
